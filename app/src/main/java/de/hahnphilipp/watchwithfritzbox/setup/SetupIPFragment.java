@@ -60,7 +60,7 @@ public class SetupIPFragment extends Fragment {
                     ((EditText)view.findViewById(R.id.setup_ip_address_input_et)).setText(ipAddress);
                     ((OnboardingActivity) requireActivity()).nextScreen();
                 }));
-                recyclerView.post(() -> recyclerAdapter.notifyDataSetChanged());
+                recyclerView.post(recyclerAdapter::notifyDataSetChanged);
                 Log.d("UPnP", "Gerät gefunden unter: " + xmlUrl);
                 view.post(() -> ((ViewAnimator)view.findViewById(R.id.devices_view_animator)).setDisplayedChild(1));
             }

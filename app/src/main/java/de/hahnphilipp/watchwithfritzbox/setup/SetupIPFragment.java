@@ -60,23 +60,19 @@ public class SetupIPFragment extends Fragment {
                     ((EditText)view.findViewById(R.id.setup_ip_address_input_et)).setText(ipAddress);
                     ((OnboardingActivity) requireActivity()).nextScreen();
                 }));
-                recyclerAdapter.notifyItemInserted(foundDevices.size() - 1);
+                recyclerView.post(() -> recyclerAdapter.notifyDataSetChanged());
                 Log.d("UPnP", "Gerät gefunden unter: " + xmlUrl);
                 view.post(() -> ((ViewAnimator)view.findViewById(R.id.devices_view_animator)).setDisplayedChild(1));
             }
 
             @Override
             public void onTimeout() {
-                //runOnUiThread(() -> {
-                    Log.d("UPnP", "Suche beendet. Kein Gerät gefunden.");
-                //});
+                Log.d("UPnP", "Suche beendet. Kein Gerät gefunden.");
             }
 
             @Override
             public void onError(final Exception e) {
-                //runOnUiThread(() -> {
-                    Log.e("UPnP", "Fehler bei der Suche: " + e.getMessage());
-                //});
+                Log.e("UPnP", "Fehler bei der Suche: " + e.getMessage());
             }
         });
 

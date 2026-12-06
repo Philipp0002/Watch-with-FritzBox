@@ -3,11 +3,11 @@ apply plugin: 'kotlin-parcelize'
 
 android {
     namespace "de.hahnphilipp.watchwithfritzbox"
-    compileSdkVersion 36
+    compileSdkVersion 37
     defaultConfig {
         applicationId "de.hahnphilipp.watchwithfritzbox"
         minSdkVersion 22
-        targetSdkVersion 36
+        targetSdkVersion 37
         versionCode 20
         versionName "1.19"
         vectorDrawables.useSupportLibrary = true

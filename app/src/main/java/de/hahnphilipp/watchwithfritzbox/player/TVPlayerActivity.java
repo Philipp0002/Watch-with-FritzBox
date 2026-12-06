@@ -294,6 +294,9 @@ public class TVPlayerActivity extends FragmentActivity implements MediaPlayer.Ev
      * @param animation Animation type (0 = no animation, 1 = slide in from right, 2 = slide in from left)
      */
     public void addOverlayFragment(Fragment fragment, int animation) {
+        if(getSupportFragmentManager().getFragments().contains(fragment)) {
+            return;
+        }
         FragmentTransaction ft = getSupportFragmentManager().beginTransaction();
         if (animation > 0) {
             ft

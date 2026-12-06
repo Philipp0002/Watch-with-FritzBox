@@ -246,6 +246,9 @@ public class OnboardingActivity extends FragmentActivity {
     }
 
     private void showFragment(Fragment fragment) {
+        if(this.currentFragment == fragment) {
+            return;
+        }
         this.currentFragment = fragment;
         fragment.setEnterTransition(new MaterialSharedAxis(MaterialSharedAxis.X, true));
         fragment.setReturnTransition(new MaterialSharedAxis(MaterialSharedAxis.X, false));

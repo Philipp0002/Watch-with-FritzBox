@@ -2,7 +2,10 @@
     <string name="app_name">Watch with FritzBox</string>
 
     <string name="rich_input_setup_title">Live Channels</string>
-    <string name="rich_input_setup_wait">Einen Moment bitte...</string>
+    <string name="rich_input_setup_wait">Einen Moment bitte…</string>
+    <string name="rich_input_setup_insert_channels">(lade Sender)</string>
+    <string name="rich_input_setup_insert_epg_events">(lade Programminfos)</string>
+    <string name="rich_input_setup_insert_finishing">(wird fertiggestellt)</string>
 
     <string name="not_tv_title">Kein Fernseher?</string>
     <string name="not_tv_msg">Diese App wurde für Android TV und Fire TV gemacht. Geräte ohne Fernbedienung können diese App nicht nutzen!</string>

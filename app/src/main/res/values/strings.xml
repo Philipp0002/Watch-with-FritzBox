@@ -3,7 +3,10 @@
 
     <string name="rich_input_label" translatable="false">Watch with FritzBox</string>
     <string name="rich_input_setup_title">Live Channels</string>
-    <string name="rich_input_setup_wait">Just a second...</string>
+    <string name="rich_input_setup_wait">Just a second…</string>
+    <string name="rich_input_setup_insert_channels">(loading channels)</string>
+    <string name="rich_input_setup_insert_epg_events">(loading epg events)</string>
+    <string name="rich_input_setup_insert_finishing">(finishing)</string>
 
     <string name="not_tv_title">Not a TV?</string>
     <string name="not_tv_msg">This app is made for Android TV and Fire TV. Devices with no remote controls cannot use this app properly.</string>

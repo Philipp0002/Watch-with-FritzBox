@@ -124,14 +124,18 @@ public class RichTvInputService extends TvInputService {
             if(trackId == null) {
                 if(type == TYPE_AUDIO) {
                     player.setAudioTrack(deselectAudioTrackId);
+                    notifyTrackSelected(TYPE_AUDIO, null);
                 } else if(type == TYPE_SUBTITLE) {
                     player.setSpuTrack(deselectSubtitleTrackId);
+                    notifyTrackSelected(TYPE_SUBTITLE, null);
                 }
             } else {
                 if(type == TYPE_AUDIO) {
                     player.setAudioTrack(Integer.parseInt(trackId));
+                    notifyTrackSelected(TYPE_AUDIO, trackId);
                 } else if(type == TYPE_SUBTITLE) {
                     player.setSpuTrack(Integer.parseInt(trackId));
+                    notifyTrackSelected(TYPE_SUBTITLE, trackId);
                 }
             }
             return true;
